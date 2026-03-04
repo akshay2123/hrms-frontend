@@ -1,0 +1,63 @@
+.attendance-page {
+  max-width: 900px;
+}
+
+.attendance-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.attendance-form input,
+.attendance-form select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.attendance-form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.attendance-form button:hover {
+  background: #1d4ed8;
+}
+
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.attendance-table th {
+  background: #f1f5f9;
+  padding: 10px;
+  text-align: left;
+}
+
+.attendance-table td {
+  padding: 10px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.attendance-table tr:hover {
+  background: #f8fafc;
+}
+
+.delete-btn {
+  background: #ef4444;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
